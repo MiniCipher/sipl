@@ -50,7 +50,7 @@ $ sipl eval examples/power.sipl --state "X=5, Y=2"
 Потрібен **Python 3.10+**. Зовнішніх залежностей немає.
 
 ```bash
-git clone https://github.com/YOUR-GITHUB-USERNAME/sipl-semantics.git
+git clone https://github.com/MiniCipher/sipl
 cd sipl-semantics
 python -m venv .venv
 # Windows:      .venv\Scripts\activate
